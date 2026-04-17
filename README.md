@@ -1,4 +1,4 @@
-# Static Website Deployment on GitHub Pages
+#  Task 5 - Static Website Deployment on GitHub Pages
 
 This project is a simple static website deployed using GitHub Pages.
 
@@ -9,7 +9,6 @@ Host a static website for free using GitHub Pages.
 - index.html
 - style.css
 - script.js
-- images
 
 ## Deployment
 The site was uploaded directly to GitHub and deployed using GitHub Pages from the main branch and root folder.

@@ -1,30 +1,37 @@
-# To-Do List Web App
+# Task 4 - Mobile-Friendly Website Using CSS Media Queries
 
-A simple front-end To-Do List app built using HTML, CSS, and Vanilla JavaScript.
+This project converts a desktop-style website into a mobile-friendly responsive layout using CSS media queries.
+
+## Objective
+Make the website responsive for mobile, tablet, and desktop screens.
 
 ## Features
-- Add new tasks
-- Mark tasks as complete
-- Delete tasks
-- Instant UI updates without page reload
-- Responsive design
-- Data saved using localStorage
+- Responsive header with hamburger menu
+- Hero section that stacks on smaller screens
+- Responsive image scaling
+- Card layout changes from 3 columns to 1 column on mobile
+- Mobile-friendly navigation menu
+- No horizontal scrolling
+
+## Technologies Used
+- HTML5
+- CSS3
+- CSS Media Queries
 
 ## Files
 - `index.html`
 - `style.css`
-- `script.js`
+- `README.md`
 
-## How to Run
-1. Open the project in VS Code
-2. Install and use the **Live Server** extension
-3. Open `index.html` with Live Server
-4. Test adding, completing, and deleting tasks
+## How It Works
+- Desktop layout is shown by default.
+- Media queries at `max-width: 768px` and `max-width: 480px` adjust the layout for tablets and phones.
+- The navigation turns into a hamburger menu on smaller screens.
+- Sections stack vertically and text sizes reduce for better mobile readability.
 
-## Concepts Used
-- DOM manipulation
-- Event listeners
-- Event delegation
-- CSS responsive design
-- JavaScript arrays
-- localStorage
+## Testing
+The page was tested using Chrome DevTools device toolbar by resizing the viewport and checking the responsive behavior on mobile sizes.
+
+## GitHub Repository
+Add your repository link here after uploading:
+https://github.com/ashishvishwakarmagovind-spec/responsive-mobile-website
